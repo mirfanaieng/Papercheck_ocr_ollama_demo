@@ -1,0 +1,15 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.pyc
+__pycache__/
+*.html
+*.DS_Store
+*.log
+first_ext_img.png
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
